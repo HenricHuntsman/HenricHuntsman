@@ -2,96 +2,93 @@
 
 ![Henric — Build, Test, Explore](assets/profile-banner.svg)
 
-# Hi, I'm Henric 👋
+# Henric Huntsman
 
-**Australian developer · Local-first AI · Developer tools · Game tooling**
+**Australian developer · Native AI · Linux systems · ARM64 research**
 
-[**Open DragonHub**](https://repoforge-dashboard.vercel.app/dragonhub.html) · [Explore repositories](https://github.com/HenricHuntsman?tab=repositories) · [DragonForge Code](https://github.com/HenricHuntsman/dragonforge-code) · [OpenCode](https://github.com/HenricHuntsman/opencode) · [Rabbit Code](https://github.com/HenricHuntsman/rabbit-foundry) · [mini-AGI](https://github.com/HenricHuntsman/mini-AGI)
+[DragonHub](https://repoforge-dashboard.vercel.app/dragonhub.html) · [Repositories](https://github.com/HenricHuntsman?tab=repositories) · [DragonNova-LLM](https://github.com/HenricHuntsman/DragonNova-LLM) · [DragonNova Studio](https://github.com/HenricHuntsman/DragonNova-Studio)
 
 </div>
 
-I learn by building, testing and improving practical software. My interests include local AI on Linux, terminal coding assistants, game tools and creative applications.
+I build and investigate local-first software, from assembly inference engines and Linux systems to developer tools and creative applications. My focus is understanding how software works, testing it on real hardware, and making it practical to use without mandatory cloud services.
 
-My current focus is **Seed Engine debugging, ARM64 tooling, local Ollama workflows, DragonForge Code and reproducible development**. Projects here range from experiments to maintained community forks; check each repository's documentation, tests and releases for its current state.
+## Featured engineering — December 2026
 
-## Current focus — 19 November 2026
+| Project | Focus | Status |
+| --- | --- | --- |
+| [DragonNova-LLM](https://github.com/HenricHuntsman/DragonNova-LLM) | Native x86-64 assembly inference, experimental Blackwell SM120 PTX, bare-metal CPU OS and training | Experimental; recorded local tests |
+| [DragonNova Studio](https://github.com/HenricHuntsman/DragonNova-Studio) | Installable Linux AI terminal application with CPU, GPU and Ollama backends | v2.1 development preview |
+| [llm.asm research fork](https://github.com/HenricHuntsman/llm.asm) | Upstream assembly engine research and comparison | Upstream-derived |
+| [DragonForge Code](https://github.com/HenricHuntsman/dragonforge-code) | Local coding workspace and OpenCode launcher | Development |
+| [Greenlight / mini-AGI](https://github.com/HenricHuntsman/mini-AGI) | Continual learning, checkpoint and resume reliability | Research |
 
-- **DragonHub diagnostics** — Nine Linux development diagnostics were added on 4 November. The milestone recorded 62 passing regression tests using local fixtures.
-- **ARM64 and Linux tooling** — XenonRecomp’s read-only NSO0 metadata audit merged after nine synthetic tests passed in GitHub Actions. MacNativeGames’ Linux shader protocol checks passed. Its macOS settings-panel regression remains open. Stela’s translation and boot work is still in development.
-- **Local coding tools** — DragonForge Code’s current default branch provides an Ubuntu launcher for OpenCode Revival with optional Ollama. OpenCode and Rabbit Code cover terminal coding and local model workflows.
-- **Greenlight Recur** — Checkpoint and restart reliability remain the focus. Consumer-GPU resume validation and longer training runs remain open in the published assessment.
+Broader DragonHub research also includes DragonNova Linux, DragonBridge ARM64 execution, DragonDroid Android architecture and safe binary inspection. These are ongoing workstreams, not claims of production-ready releases.
 
-[19 November repository catch-up and CI evidence](docs/ACTIVITY-CHECK-2026-11-19.md) · [2 November activity snapshot](docs/ACTIVITY-CHECK-2026-11-02.md) · [19 October history](docs/ACTIVITY-CHECK-2026-10-19.md)
+## Native AI research
 
-## Featured work
+December development records document:
 
-| Project | Focus |
+- Qwen3-0.6B CPU inference: approximately 62 tokens/s on the reference Ryzen machine.
+- Experimental SM120 GPU inference: 11 kernel checks reported passing, with text generation around 6.7 tokens/s.
+- Numerical math and Q4 tests, BIOS-mode QEMU boot and Mini-GPT checkpoint/resume tests reported passing.
+- Studio: six development tests reported passing, local chat, diagnostics and JSON output.
+
+These are recorded development results, not independently certified benchmarks. Different models and backends are not directly comparable. UEFI graphical boot, GPU optimisation, ARM64 integration and wider compatibility remain research priorities.
+
+[Engine verification](https://github.com/HenricHuntsman/DragonNova-LLM/blob/main/VERIFICATION.md) · [Terminal evidence](https://github.com/HenricHuntsman/DragonNova-LLM/blob/main/UPSTREAM_EVIDENCE.md) · [Studio documentation](https://github.com/HenricHuntsman/DragonNova-Studio)
+
+## Development tools
+
+[OpenCode](https://github.com/HenricHuntsman/opencode) · [Rabbit Code](https://github.com/HenricHuntsman/rabbit-foundry) · [Kilo Code](https://github.com/HenricHuntsman/kilocode) · [Kilo legacy](https://github.com/HenricHuntsman/kilocode-legacy) · [Huntsman Repo Manager](https://github.com/HenricHuntsman/repo-manager-ultimate) · [AgentFoundry](https://github.com/HenricHuntsman/AgentFoundry-instantly)
+
+## Games, graphics and creative projects
+
+| Area | Projects |
 | --- | --- |
-| [FORGE Integration Lab / Kimi-K2](https://github.com/HenricHuntsman/Kimi-K2) | Python prototype with a local Ollama/Qwen adapter; live GPU and browser qualification pending |
-| [DragonForge Code](https://github.com/HenricHuntsman/dragonforge-code) | Ubuntu Bash launcher for Go-based OpenCode Revival, with selectable workspaces and optional Ollama |
-| [OpenCode — Welcome Back Edition](https://github.com/HenricHuntsman/opencode) | Community continuation of the original OpenCode terminal assistant, including local model endpoints and reusable skills |
-| [Rabbit Code](https://github.com/HenricHuntsman/rabbit-foundry) | Local-first Python coding agent, model gateway and experimental Linux workspace |
-| [Greenlight Recur / mini-AGI](https://github.com/HenricHuntsman/mini-AGI) | Experimental local AI training, checkpoint/resume reliability, evaluation and Training Doctor tooling |
-| [Huntsman Repo Manager](https://github.com/HenricHuntsman/repo-manager-ultimate) | Repository inventory and review tools |
-| [QuestMaster Pro](https://github.com/HenricHuntsman/QuestMaster-Pro) | World of Warcraft addon and guide tooling |
-| [Book Publish Forge](https://github.com/HenricHuntsman/book-publish-forge) | Writing and publishing workflows |
-| [AgentFoundry Workspace](https://github.com/HenricHuntsman/AgentFoundry-instantly) | Experimental developer workspace and application tooling |
+| Game tooling | [QuestMaster Pro](https://github.com/HenricHuntsman/QuestMaster-Pro), [Azeroth Pilot Reloaded](https://github.com/HenricHuntsman/azeroth-pilot-reloaded), [TrinityCore](https://github.com/HenricHuntsman/TrinityCore) |
+| Systems research | [XenonRecomp](https://github.com/HenricHuntsman/XenonRecomp), [MacNativeGames](https://github.com/HenricHuntsman/MacNativeGames), [Stela](https://github.com/HenricHuntsman/Stela), [Nexus](https://github.com/HenricHuntsman/Nexus) |
+| Creative software | [Book Publish Forge](https://github.com/HenricHuntsman/book-publish-forge), [Wordcraft](https://github.com/HenricHuntsman/wordcraft), [Artcraft](https://github.com/HenricHuntsman/artcraft) |
 
-## More to explore
-
-- **Creative tools:** [Wordcraft](https://github.com/HenricHuntsman/wordcraft), [Artcraft](https://github.com/HenricHuntsman/artcraft), and [Nebula Ultimate](https://github.com/HenricHuntsman/NebulaUltimate).
-- **Game development:** [Azeroth Pilot Reloaded](https://github.com/HenricHuntsman/azeroth-pilot-reloaded), [Trinity Studio Architecture](https://github.com/HenricHuntsman/Trinity-Studio-Architecture), and the separate [QuestMasterPro legacy collection](https://github.com/HenricHuntsman/QuestMasterPro).
-- **Reverse-engineering research:** [REA](https://github.com/HenricHuntsman/rea) and [LLM4Decompile](https://github.com/HenricHuntsman/LLM4Decompile).
-- **Upstream-derived work and references:** [Codex](https://github.com/HenricHuntsman/codex), [Continue](https://github.com/HenricHuntsman/continue), [Gemini CLI](https://github.com/HenricHuntsman/gemini-cli), [Kilo Code](https://github.com/HenricHuntsman/kilocode), and [TrinityCore](https://github.com/HenricHuntsman/TrinityCore).
-
-Upstream authorship, notices and licences belong with each project. A repository on my account can contain upstream code, my changes, or preserved experiments.
-
-## My development setup
+## Development environment
 
 ![Linux](https://img.shields.io/badge/Linux-333?logo=linux&logoColor=white)
+![Assembly](https://img.shields.io/badge/x86--64-NASM-555)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white)
+![NVIDIA](https://img.shields.io/badge/NVIDIA-Blackwell-76B900?logo=nvidia&logoColor=white)
 
-Linux, Python, TypeScript, Node.js, Git, Ollama and NVIDIA GPU tooling are part of my workflow. I prefer on-device models and tools that can operate without mandatory cloud services.
+Reference workstation: Pop!_OS, AMD Ryzen 5 5600XT, 64 GB RAM and RTX 5060 Ti 16 GB. I work with native assembly, C/C++, Python, Linux tooling, Git, QEMU and local Ollama models.
 
-## How I work
+## Engineering principles
 
-- Test changes and record what actually ran.
-- Keep experimental research, stable work and historical archives distinct.
-- Preserve checkpoints, history and upstream credit.
-- Make tools readable, accessible and practical.
-- Publish measured results; use each project's CI and releases for build status.
+- Local-first computing and user control.
+- Reproducible tests and honest performance measurements.
+- Preserve upstream attribution, licence notices and project history.
+- Keep experimental research separate from stable software.
+- No claim of a successful build without supporting evidence.
 
-FORGE is my broader direction for modular local developer tooling. It remains work in progress.
+## Repository index and history
 
-## Recovery queue
+[**December public repository index**](docs/PUBLIC-REPOSITORIES-2026-12-06.md) · [Historical project catalogue](docs/PROJECT-CATALOGUE.md) · [November profile archive](docs/PROFILE-SNAPSHOT-2026-11-19.md)
 
-[**Working tools, repairable prototypes, research, planning seeds and archives**](docs/RECOVERY-BOARD-2026-10-18.md) — each public project has a separate next milestone.
+<details>
+<summary>Earlier engineering reports and preserved work</summary>
 
-## Project catalogue
+- [19 November activity and CI evidence](docs/ACTIVITY-CHECK-2026-11-19.md)
+- [2 November activity snapshot](docs/ACTIVITY-CHECK-2026-11-02.md)
+- [19 October history](docs/ACTIVITY-CHECK-2026-10-19.md)
+- [Program maturity assessment](docs/PROGRAM-MATURITY-2026-11-01.md)
+- [Recovery board](docs/RECOVERY-BOARD-2026-10-18.md)
+- [Linux projects and revival milestones](docs/linux/README.md)
+- [Migration history](docs/HENRICHUNTSMAN-MIGRATION.md)
+- [Early prototypes](archive/README.md)
+- [Development-hours tracker](tools/dev-hours/README.md)
 
-[**All project names, maturity and remaining work**](docs/PROJECT-CATALOGUE.md) · [Claims corrected](docs/CLAIMS-REVIEW-2026-10-18.md)
+</details>
 
-## Development status
+Repositories include original work, experimental derivatives, community forks and reference material. Consult each repository's own licence, credits, tests and releases.
 
-[**Program maturity and build evidence — 1 November 2026**](docs/PROGRAM-MATURITY-2026-11-01.md)
+---
 
-OpenCode has a published development release. Rabbit Code, RepoForge, QuestMaster Pro and the Book Publish Forge desktop app are beta candidates for controlled testing. Other projects range from alpha research to planning and upstream references. These are review assessments; none is qualified as RC or RTM by this review.
-
-## Repository guide
-
-This profile repository holds the banner, documentation, a local [development-hours tracker](tools/dev-hours/README.md), and [preserved early prototypes](archive/README.md).
-
-The 19 November catch-up covered **51 owned repositories**. The [public catalogue](docs/PROJECT-CATALOGUE.md) lists all **41 public repositories**. The [18 October audit](docs/REPOSITORY-AUDIT-2026-10-18.md) remains available as a historical record.
-
-[Migration status](docs/HENRICHUNTSMAN-MIGRATION.md) · [Naming catalogue](docs/PROJECT-NAMING-CATALOGUE-2026-10-14.md) · [Live GitHub activity](https://github.com/HenricHuntsman)
-
-Development hours are not yet published. Git commits are not a measure of time worked.
-
-*Updated 19 November 2026 (Australia/Melbourne).*
-
-[Linux projects: folders, preserved history and revival milestones](docs/linux/README.md).
-
-[18 October repository catch-up: upstream gaps, update PRs and new findings](docs/REPOSITORY-CATCH-UP-2026-10-18.md).
+*Updated 6 December 2026 · Australia/Melbourne*
