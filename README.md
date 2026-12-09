@@ -16,6 +16,7 @@ I build and investigate local-first software, from assembly inference engines an
 
 | Project | Focus | Status |
 | --- | --- | --- |
+| [DragonSilicon](https://github.com/HenricHuntsman/DragonSilicon) | Independent Stela continuation: ARM64-to-x86-64 translation and experimental UEFI | Alpha 003 research; 483 reported native library tests passed, boot unverified |
 | [DragonNova-LLM](https://github.com/HenricHuntsman/DragonNova-LLM) | Native x86-64 assembly inference, experimental Blackwell SM120 PTX, bare-metal CPU OS and training | Experimental; recorded local tests |
 | [DragonNova Studio](https://github.com/HenricHuntsman/DragonNova-Studio) | Installable Linux AI terminal application with CPU, GPU and Ollama backends | v2.1 development preview |
 | [llm.asm research fork](https://github.com/HenricHuntsman/llm.asm) | Upstream assembly engine research and comparison | Upstream-derived |
@@ -23,6 +24,10 @@ I build and investigate local-first software, from assembly inference engines an
 | [Greenlight / mini-AGI](https://github.com/HenricHuntsman/mini-AGI) | Continual learning, checkpoint and resume reliability | Research |
 
 Broader DragonHub research also includes DragonNova Linux, DragonBridge ARM64 execution, DragonDroid Android architecture and safe binary inspection. These are ongoing workstreams, not claims of production-ready releases.
+
+## DragonSilicon revival — 9 December 2026
+
+The recovered Stela fork is now DragonSilicon. Native ARM64 macOS development logs report successful compiler, engine and CLI debug builds, and 115 format plus 368 loader tests passing (10 ignored). Compiler and engine test compilation remain blocked on the reference host; the full x86-64 UEFI build and boot are not yet verified. [Alpha 003 draft research](https://github.com/HenricHuntsman/DragonSilicon/pull/2) · [OverSeen audit](https://github.com/HenricHuntsman/DragonSilicon/blob/research/dragon-silicon-alpha-003/docs/dragon-silicon/OVERSEEN-002.md).
 
 ## Native AI research
 
@@ -46,7 +51,7 @@ These are recorded development results, not independently certified benchmarks. 
 | Area | Projects |
 | --- | --- |
 | Game tooling | [QuestMaster Pro](https://github.com/HenricHuntsman/QuestMaster-Pro), [Azeroth Pilot Reloaded](https://github.com/HenricHuntsman/azeroth-pilot-reloaded), [TrinityCore](https://github.com/HenricHuntsman/TrinityCore) |
-| Systems research | [XenonRecomp](https://github.com/HenricHuntsman/XenonRecomp), [MacNativeGames](https://github.com/HenricHuntsman/MacNativeGames), [Stela](https://github.com/HenricHuntsman/Stela), [Nexus](https://github.com/HenricHuntsman/Nexus) |
+| Systems research | [XenonRecomp](https://github.com/HenricHuntsman/XenonRecomp), [MacNativeGames](https://github.com/HenricHuntsman/MacNativeGames), [DragonSilicon](https://github.com/HenricHuntsman/DragonSilicon), [Nexus](https://github.com/HenricHuntsman/Nexus) |
 | Creative software | [Book Publish Forge](https://github.com/HenricHuntsman/book-publish-forge), [Wordcraft](https://github.com/HenricHuntsman/wordcraft), [Artcraft](https://github.com/HenricHuntsman/artcraft) |
 
 ## Development environment
@@ -70,7 +75,7 @@ Reference workstation: Pop!_OS, AMD Ryzen 5 5600XT, 64 GB RAM and RTX 5060 Ti 16
 
 ## Repository index and history
 
-[**December public repository index**](docs/PUBLIC-REPOSITORIES-2026-12-06.md) · [Historical project catalogue](docs/PROJECT-CATALOGUE.md) · [November profile archive](docs/PROFILE-SNAPSHOT-2026-11-19.md)
+[**December 9 public repository index — 48 repositories**](docs/PUBLIC-REPOSITORIES-2026-12-09.md) · [Historical project catalogue](docs/PROJECT-CATALOGUE.md) · [November profile archive](docs/PROFILE-SNAPSHOT-2026-11-19.md)
 
 <details>
 <summary>Earlier engineering reports and preserved work</summary>
@@ -91,4 +96,4 @@ Repositories include original work, experimental derivatives, community forks an
 
 ---
 
-*Updated 6 December 2026 · Australia/Melbourne*
+*Updated 9 December 2026 · Australia/Melbourne*
