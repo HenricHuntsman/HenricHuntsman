@@ -29,6 +29,10 @@ Broader DragonHub research also includes DragonNova Linux, DragonBridge ARM64 ex
 
 The recovered Stela fork is now DragonSilicon. Native ARM64 macOS development logs report successful compiler, engine and CLI debug builds, and 115 format plus 368 loader tests passing (10 ignored). Compiler and engine test compilation remain blocked on the reference host; the full x86-64 UEFI build and boot are not yet verified. [Alpha 003 draft research](https://github.com/HenricHuntsman/DragonSilicon/pull/2) · [OverSeen audit](https://github.com/HenricHuntsman/DragonSilicon/blob/research/dragon-silicon-alpha-003/docs/dragon-silicon/OVERSEEN-002.md).
 
+## Linux and local AI work in review
+
+I’m testing [live image builds for DragonNova Linux](https://github.com/HenricHuntsman/Fedora-Pop-OSRemix) and tracking [QEMU boot checks](https://github.com/HenricHuntsman/DragonNova-LLM/pull/2). The [Windows Ollama benchmark script](https://github.com/HenricHuntsman/DragonNova-LLM/pull/3) is awaiting hardware validation.
+
 ## Native AI research
 
 December development records document:
@@ -75,7 +79,7 @@ Reference workstation: Pop!_OS, AMD Ryzen 5 5600XT, 64 GB RAM and RTX 5060 Ti 16
 
 ## Repository index and history
 
-[**December 9 public repository index — 48 repositories**](docs/PUBLIC-REPOSITORIES-2026-12-09.md) · [Historical project catalogue](docs/PROJECT-CATALOGUE.md) · [November profile archive](docs/PROFILE-SNAPSHOT-2026-11-19.md)
+[**14 December public repository index — 49 repositories**](docs/PUBLIC-REPOSITORIES-2026-12-14.md) · [9 December index](docs/PUBLIC-REPOSITORIES-2026-12-09.md) · [Historical project catalogue](docs/PROJECT-CATALOGUE.md) · [November profile archive](docs/PROFILE-SNAPSHOT-2026-11-19.md)
 
 <details>
 <summary>Earlier engineering reports and preserved work</summary>
@@ -96,4 +100,4 @@ Repositories include original work, experimental derivatives, community forks an
 
 ---
 
-*Updated 9 December 2026 · Australia/Melbourne*
+*Updated 14 December 2026 · Australia/Melbourne*
