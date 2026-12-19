@@ -18,6 +18,8 @@ jobs:
       OLLAMA_MODELS: /tmp/skai-models
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/checkout@v4
         with:
           repository: Endrx2008/skai_ap
@@ -50,27 +52,25 @@ jobs:
           path: evidence/
   skorpion:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/checkout@v4
         with:
           repository: Endrx2008/skorpion_os
           ref: e24616de79cfb5941b9287e9ebe4534baa45a7b5
           path: upstream/skorpion
           persist-credentials: false
+      - name: Exercise download and checksum failure paths offline
+        run: bash tools/external-linux/test-verify-skorpion.sh
       - name: Install VM tools
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends qemu-system-x86 ovmf xorriso aria2
-      - name: Retrieve ISO linked by upstream
-        run: |
-          mkdir -p evidence
-          timeout 1500 aria2c --continue=true --max-connection-per-server=8 --split=8 --min-split-size=16M --connect-timeout=15 --timeout=30 --max-tries=3 --retry-wait=5 --summary-interval=30 --file-allocation=none --dir=. --out=skorpion.iso 'https://downloads.sourceforge.net/project/skos/skorpion_lite-3.5/skorpion_lite-3.5.iso' 2>&1 | tee evidence/download.log
-          echo 'cde94abb299ca213d38b69dfb1b9531903c9fe4ef3df9533ab2da566e2e03b64  skorpion.iso' | sha256sum -c - | tee evidence/iso-checksum-verification.txt
-          sha256sum skorpion.iso > evidence/iso-sha256.txt
-          file skorpion.iso > evidence/image-type.txt
-          xorriso -indev skorpion.iso -report_el_torito plain > evidence/boot-catalog.txt 2>&1
+      - name: Download and verify the pinned ISO before inspection
+        run: bash tools/external-linux/verify-skorpion.sh
       - name: Capture isolated UEFI boot
         run: python tools/external-linux/skorpion_capture.py
       - uses: actions/upload-artifact@v4
