@@ -1,0 +1,29 @@
+name: Profile and catalogue checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate local links and catalogue entries
+        run: python3 tools/check_catalogue.py
+      - name: Read public GitHub listings
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api --paginate --slurp '/users/HenricHuntsman/repos?type=owner&per_page=100' |
+            jq -e 'add | map(select(.private == false) | {html_url, fork, private})' > "$RUNNER_TEMP/public.json"
+      - name: Check public visibility and fork labels
+        run: python3 tools/check_catalogue.py --public-json "$RUNNER_TEMP/public.json"
