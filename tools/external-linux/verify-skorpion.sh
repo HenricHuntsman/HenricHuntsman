@@ -10,7 +10,7 @@ fi
 stage=$(mktemp -d .skorpion-download.XXXXXXXX)
 trap 'rm -rf "$stage"' EXIT
 expected=cde94abb299ca213d38b69dfb1b9531903c9fe4ef3df9533ab2da566e2e03b64
-url='https://downloads.sourceforge.net/project/skos/skorpion_lite-3.5/skorpion_lite-3.5.iso'
+url='https://downloads.sourceforge.net/project/skos/old_releases/skorpion_lite-3.5/skorpion_lite-3.5.iso'
 if timeout 3600 aria2c --continue=true --max-connection-per-server=8 --split=8 \
     --min-split-size=16M --connect-timeout=15 --timeout=30 --max-tries=3 \
     --retry-wait=5 --summary-interval=30 --file-allocation=none \

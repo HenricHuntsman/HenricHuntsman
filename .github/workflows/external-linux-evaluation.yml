@@ -22,7 +22,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          repository: Endrx2008/skai_ap
+          repository: HenricHuntsman/skai_ap
           ref: 3bd015fe45653b867fab2cb8c98e7c8c8f0a8238
           path: upstream/skai
           persist-credentials: false
