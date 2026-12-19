@@ -1,6 +1,6 @@
 # Public repositories
 
-[Henric Huntsman](../README.md) · 20 December 2026 · 50 repositories
+[Henric Huntsman](../README.md) · 20 December 2026 · 49 selected repositories
 
 Browse by topic. The upstream column identifies the parent recorded by GitHub for each fork. A dash means GitHub lists the repository independently. Individual projects may incorporate other work under their own licence terms.
 
@@ -53,7 +53,6 @@ Browse by topic. The upstream column identifies the parent recorded by GitHub fo
 | Repository | What you’ll find | Upstream |
 | --- | --- | --- |
 | [book-publish-forge](https://github.com/HenricHuntsman/book-publish-forge) | Linux desktop tools for preparing books for publication. | — |
-| [LisaAI-DatingApp](https://github.com/HenricHuntsman/LisaAI-DatingApp) | SwiftUI journal for practising conversations with local storage. | — |
 | [artcraft](https://github.com/HenricHuntsman/artcraft) | Creative software for design and media production. | [storytold/artcraft](https://github.com/storytold/artcraft) |
 | [wordcraft](https://github.com/HenricHuntsman/wordcraft) | Rust word processor and document design tools. | [storytold/wordcraft](https://github.com/storytold/wordcraft) |
 
