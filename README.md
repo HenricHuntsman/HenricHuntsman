@@ -23,8 +23,9 @@ These runs show what passed on the linked commits. GitHub stores build artifacts
 | Project | What the run checked |
 | --- | --- |
 | [Vitruvian](https://github.com/HenricHuntsman/Vitruvian/actions/runs/50499972735) | Built and uploaded the ISO and Debian packages. A hardware boot test is still open. |
-| [DragonNova-LLM](https://github.com/HenricHuntsman/DragonNova-LLM/actions/runs/50499824732) | Booted the assembly kernel in QEMU and checked a generated response from Qwen3-0.6B. |
-| [RepoForge](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/50499862156) | Completed Linux package qualification alongside the [dashboard tests](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/50499862113). |
+| [DragonNova-LLM](https://github.com/HenricHuntsman/DragonNova-LLM/actions/runs/50548144391) | Booted the assembly kernel in QEMU and checked Qwen3-0.6B generation. [Three quantisation formats](https://github.com/HenricHuntsman/DragonNova-LLM/actions/runs/50548144379) passed smoke tests. |
+| [DragonNova Studio](https://github.com/HenricHuntsman/DragonNova-Studio/actions/runs/50548414772) | Passed 13 interface tests and checked installation and removal. Native inference was skipped because this test environment lacked the engine or weights. |
+| [RepoForge](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/50499862156) | Qualified Linux packages. The [updated dashboard](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/50547559617) passed 37 web and 17 Python tests. |
 | [QuestMaster Pro](https://github.com/HenricHuntsman/QuestMaster-Pro/actions/runs/50501547627) | Checked Lua syntax, add-on manifests and startup behaviour. |
 
 ## Inside the lab
@@ -47,9 +48,7 @@ I also work on [quest navigation](https://github.com/HenricHuntsman/QuestMaster-
 - [Migration history](docs/HENRICHUNTSMAN-MIGRATION.md)
 - [Early prototypes](archive/README.md)
 - [Development-hours tracker](tools/dev-hours/README.md)
-
-
-- [December 9 catalogue](docs/PUBLIC-REPOSITORIES-2026-12-09.md)
+- [9 December catalogue](docs/PUBLIC-REPOSITORIES-2026-12-09.md)
 - [Historical project catalogue](docs/PROJECT-CATALOGUE.md)
 - [November profile](docs/PROFILE-SNAPSHOT-2026-11-19.md)
 - [DragonSilicon translation research](https://github.com/HenricHuntsman/DragonSilicon/pull/2)
