@@ -4,7 +4,7 @@
 
 I’m a developer in Australia building local AI tools and experimenting with Linux systems. I work on both ends of the stack, from the assembly instructions that run a language model to the terminal where you chat with it.
 
-**[Browse the project catalogue](docs/PUBLIC-REPOSITORIES-2026-12-20.md)** · [GitHub repositories](https://github.com/HenricHuntsman?tab=repositories) · [DragonHub](https://repoforge-dashboard.vercel.app/dragonhub.html)
+**[Browse the project catalogue](docs/PUBLIC-REPOSITORIES-2026-12-20.md)** · **[Activity and changed files](docs/ACTIVITY-CHECK-2026-12-20.md)** · [GitHub repositories](https://github.com/HenricHuntsman?tab=repositories) · [DragonHub](https://repoforge-dashboard.vercel.app/dragonhub.html)
 
 ## Selected projects
 
@@ -27,6 +27,10 @@ These runs show what passed on the linked commits. GitHub stores build artifacts
 | [DragonNova Studio](https://github.com/HenricHuntsman/DragonNova-Studio/actions/runs/50548414772) | Passed 13 interface tests and checked installation and removal. Native inference was skipped because this test environment lacked the engine or weights. |
 | [RepoForge](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/50499862156) | Qualified Linux packages. The [updated dashboard](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/50547559617) passed 37 web and 17 Python tests. |
 | [QuestMaster Pro](https://github.com/HenricHuntsman/QuestMaster-Pro/actions/runs/50501547627) | Checked Lua syntax, add-on manifests and startup behaviour. |
+
+## December updates
+
+The [November and December calendar](docs/ACTIVITY-CHECK-2026-12-20.md#daily-activity) groups work by Melbourne date. For a closer look, browse the [changed files](docs/ACTIVITY-CHECK-2026-12-20.md#changed-files-since-9-december) or open the [repository index](docs/ACTIVITY-CHECK-2026-12-20.md#repository-files) to see the latest commit and README for each listed project.
 
 ## Inside the lab
 

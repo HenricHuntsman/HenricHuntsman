@@ -2,6 +2,8 @@
 
 [Henric Huntsman](../README.md) · 20 December 2026 · 49 selected repositories
 
+[Activity by month, week and day](ACTIVITY-CHECK-2026-12-20.md) · [Repository files](ACTIVITY-CHECK-2026-12-20.md#repository-files) · [Changed files](ACTIVITY-CHECK-2026-12-20.md#changed-files-since-9-december)
+
 Browse by topic. The upstream column identifies the parent recorded by GitHub for each fork. A dash means GitHub lists the repository independently. Individual projects may incorporate other work under their own licence terms.
 
 ## Local AI and inference
@@ -14,7 +16,7 @@ Browse by topic. The upstream column identifies the parent recorded by GitHub fo
 | [Kimi-K2](https://github.com/HenricHuntsman/Kimi-K2) | FORGE experiments with Kimi K2 and local Qwen models. | [MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) |
 | [llm.asm](https://github.com/HenricHuntsman/llm.asm) | Assembly inference and bare-metal operating system experiments. | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) |
 | [sapphire](https://github.com/HenricHuntsman/sapphire) | Sapphire voice assistant and agent framework. | [ddxfish/sapphire](https://github.com/ddxfish/sapphire) |
-| [skai_ap](https://github.com/HenricHuntsman/skai_ap) | Skai terminal assistant for Ollama and archived Firefox packages. | — |
+| [skai_ap](https://github.com/HenricHuntsman/skai_ap) | Ollama terminal assistant with configurable workspaces, local memory and a separate Firefox archive. | — |
 
 ## Developer tools
 
