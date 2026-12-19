@@ -16,6 +16,17 @@ I’m a developer in Australia building local AI tools and experimenting with Li
 | [Greenlight](https://github.com/HenricHuntsman/mini-AGI) | Investigates how a model resumes learning after a checkpoint in a fork of mini-AGI. | [Tests](https://github.com/HenricHuntsman/mini-AGI/tree/main/tests) |
 | [RepoForge](https://github.com/HenricHuntsman/repo-manager-ultimate) | Tracks repository health, build results and maintenance work. | [Dashboard guide](https://github.com/HenricHuntsman/repo-manager-ultimate#readme) |
 
+## Build and test results
+
+These runs show what passed on the linked commits. GitHub stores build artifacts for a limited time.
+
+| Project | What the run checked |
+| --- | --- |
+| [Vitruvian](https://github.com/HenricHuntsman/Vitruvian/actions/runs/50499972735) | Built and uploaded the ISO and Debian packages. A hardware boot test is still open. |
+| [DragonNova-LLM](https://github.com/HenricHuntsman/DragonNova-LLM/actions/runs/50499824732) | Booted the assembly kernel in QEMU and checked a generated response from Qwen3-0.6B. |
+| [RepoForge](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/50499862156) | Completed Linux package qualification alongside the [dashboard tests](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/50499862113). |
+| [QuestMaster Pro](https://github.com/HenricHuntsman/QuestMaster-Pro/actions/runs/50501547627) | Checked Lua syntax, add-on manifests and startup behaviour. |
+
 ## Inside the lab
 
 My main tools are assembly, C/C++, Python, TypeScript, QEMU and Ollama. I test on Linux with an AMD Ryzen processor and an NVIDIA RTX 5060 Ti.
