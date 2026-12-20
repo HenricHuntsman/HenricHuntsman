@@ -15,7 +15,7 @@ I’m a developer in Australia building local AI tools and experimenting with Li
 | [Fedora-Pop](https://github.com/HenricHuntsman/Fedora-Pop-OSRemix) | Builds Fedora desktop images with Pop!_OS styling. | [Build workflows](https://github.com/HenricHuntsman/Fedora-Pop-OSRemix/actions) |
 | [Greenlight](https://github.com/HenricHuntsman/mini-AGI) | Investigates how a model resumes learning after a checkpoint in a fork of mini-AGI. | [Tests](https://github.com/HenricHuntsman/mini-AGI/tree/main/tests) |
 | [RepoForge](https://github.com/HenricHuntsman/repo-manager-ultimate) | Tracks repository health, build results and maintenance work. | [Dashboard guide](https://github.com/HenricHuntsman/repo-manager-ultimate#readme) |
-| [NEXUS Forge](https://github.com/HenricHuntsman/Nexus) | Revived development workspace being recovered and modernised from earlier NEXUS work. | [Repository](https://github.com/HenricHuntsman/Nexus) |
+| [Nexus (VitruvianOS)](https://github.com/HenricHuntsman/Nexus) | Linux kernel modules bridging BeOS/Haiku userspace APIs. | [Upstream project](https://github.com/VitruvianOS/Vitruvian) |
 
 ## Project status
 
@@ -27,7 +27,7 @@ I keep project maturity explicit so experiments are not presented as finished pr
 - **Research** — exploratory engineering where results are recorded, but production readiness is not implied.
 - **Hardware validation open** — CI or emulation has passed, but the relevant physical-device test is still outstanding.
 
-NEXUS Forge is currently a **recovery / revival** project. DragonNova, Fedora-Pop and Greenlight remain active engineering work; individual verification claims are linked to their test evidence below.
+DragonNova, Fedora-Pop and Greenlight remain active engineering work; individual verification claims are linked to their test evidence below.
 
 ## Build and test results
 
