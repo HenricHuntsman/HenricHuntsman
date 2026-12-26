@@ -45,6 +45,8 @@ These runs show what passed on the linked commits. GitHub stores build artifacts
 
 **[Christmas engineering refresh · 26 December 2026](docs/CHRISTMAS-REFRESH-2026-12-26.md)** — updated public repository snapshot, active research milestones, and remaining validation gates. See the [DragonSilicon checkpoint](https://github.com/HenricHuntsman/DragonSilicon/blob/main/docs/christmas-checkpoint-2026-12-26.md) and [Emberwing benchmark checkpoint](https://github.com/HenricHuntsman/Emberwing/blob/main/emberwing/Alpha012-Christmas-benchmark.md). Local experimental results are not new CI or release claims.
 
+**[Live GitHub review · 26 December 2026](docs/CHRISTMAS-LIVE-REVIEW-2026-12-26.md)** — current sampled public commits, workflow results, skipped/cancelled jobs and reproducible catalogue checks.
+
 The [November and December calendar](docs/ACTIVITY-CHECK-2026-12-20.md#daily-activity) groups work by Melbourne date. For a closer look, browse the [changed files](docs/ACTIVITY-CHECK-2026-12-20.md#changed-files-since-9-december) or open the [repository index](docs/ACTIVITY-CHECK-2026-12-20.md#repository-files) to see the latest commit and README for each listed project.
 
 ## Inside the lab
