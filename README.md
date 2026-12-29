@@ -4,7 +4,7 @@
 
 I’m a developer in Australia building local AI tools and experimenting with Linux systems. I work on both ends of the stack, from the assembly instructions that run a language model to the terminal where you chat with it.
 
-**[Browse the project catalogue](docs/PUBLIC-REPOSITORIES-2026-12-20.md)** · **[Activity and changed files](docs/ACTIVITY-CHECK-2026-12-20.md)** · [GitHub repositories](https://github.com/HenricHuntsman?tab=repositories) · [DragonHub](https://repoforge-dashboard.vercel.app/dragonhub.html)
+**[Current public catalogue and 2027 readiness](docs/YEAR-END-ENGINEERING-2026-12-29.md)** · [Topic-based catalogue (20 December)](docs/PUBLIC-REPOSITORIES-2026-12-20.md) · **[Activity and changed files](docs/ACTIVITY-CHECK-2026-12-20.md)** · [GitHub repositories](https://github.com/HenricHuntsman?tab=repositories) · [DragonHub](https://repoforge-dashboard.vercel.app/dragonhub.html)
 
 ## Selected projects
 
@@ -16,6 +16,8 @@ I’m a developer in Australia building local AI tools and experimenting with Li
 | [Greenlight](https://github.com/HenricHuntsman/mini-AGI) | Investigates how a model resumes learning after a checkpoint in a fork of mini-AGI. | [Tests](https://github.com/HenricHuntsman/mini-AGI/tree/main/tests) |
 | [RepoForge](https://github.com/HenricHuntsman/repo-manager-ultimate) | Tracks repository health, build results and maintenance work. | [Dashboard guide](https://github.com/HenricHuntsman/repo-manager-ultimate#readme) |
 | [Nexus (VitruvianOS)](https://github.com/HenricHuntsman/Nexus) | Linux kernel modules bridging BeOS/Haiku userspace APIs. | [Upstream project](https://github.com/VitruvianOS/Vitruvian) |
+| [DragonHub Guardian](https://github.com/HenricHuntsman/DragonHub-Guardian) | Offline Linux crash-evidence research; deployment and hardware diagnosis unverified. | [Fixture verification](https://github.com/HenricHuntsman/DragonHub-Guardian/blob/bbc18c986eee36e46d6a12de5a484f14974ff80f/VERIFICATION-2026-12-29.md) |
+| [DragonForge OS](https://github.com/HenricHuntsman/DragonForge-OS) | Source-only VM persistence and signed metadata update research. | [Fixture verification](https://github.com/HenricHuntsman/DragonForge-OS/blob/dc42064c1e3e3b22af78efa48dfcbec3a182aab6/VERIFICATION-2026-12-29.md) |
 
 ## Project status
 
@@ -42,6 +44,8 @@ These runs show what passed on the linked commits. GitHub stores build artifacts
 | [QuestMaster Pro](https://github.com/HenricHuntsman/QuestMaster-Pro/actions/runs/50501547627) | Checked Lua syntax, add-on manifests and startup behaviour. |
 
 ## December updates
+
+**[Year-end engineering refresh · 29 December 2026](docs/YEAR-END-ENGINEERING-2026-12-29.md)** — 56 public repository records and refreshed verification boundaries. Guardian and DragonForge reproduced 127 offline fixture passes in a Debian workspace; hosted failures and native target checks remain separate.
 
 **[Christmas engineering refresh · 26 December 2026](docs/CHRISTMAS-REFRESH-2026-12-26.md)** — updated public repository snapshot, active research milestones, and remaining validation gates. See the [DragonSilicon checkpoint](https://github.com/HenricHuntsman/DragonSilicon/blob/main/docs/christmas-checkpoint-2026-12-26.md) and [Emberwing benchmark checkpoint](https://github.com/HenricHuntsman/Emberwing/blob/main/emberwing/Alpha012-Christmas-benchmark.md). Local experimental results are not new CI or release claims.
 
