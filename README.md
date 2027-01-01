@@ -4,7 +4,17 @@
 
 I’m a developer in Australia building local AI tools and experimenting with Linux systems. I work on both ends of the stack, from the assembly instructions that run a language model to the terminal where you chat with it.
 
-**[2027 public project catalogue](docs/PUBLIC-REPOSITORIES-2027-01-01.md)** · [2026 year-end readiness](docs/YEAR-END-ENGINEERING-2026-12-29.md) · [Topic-based catalogue (20 December)](docs/PUBLIC-REPOSITORIES-2026-12-20.md) · **[Activity and changed files](docs/ACTIVITY-CHECK-2026-12-20.md)** · [GitHub repositories](https://github.com/HenricHuntsman?tab=repositories) · [DragonHub](https://repoforge-dashboard.vercel.app/dragonhub.html)
+**[2027 public project catalogue](docs/PUBLIC-REPOSITORIES-2027-01-01.md)** · [2026 year-end readiness](docs/YEAR-END-ENGINEERING-2026-12-29.md) · [Topic-based catalogue (20 December)](docs/PUBLIC-REPOSITORIES-2026-12-20.md) · **[Activity and changed files](docs/ACTIVITY-CHECK-2026-12-20.md)** · [GitHub repositories](https://github.com/HenricHuntsman?tab=repositories)
+
+## Explore DragonHub
+
+| Destination | What you can explore |
+| --- | --- |
+| [DragonHub landing page](https://repoforge-dashboard.vercel.app/dragonhub.html) | Engineering milestones, development evidence and public repository browsing. |
+| [RepoForge dashboard](https://repoforge-dashboard.vercel.app/) | Search and compare repositories, inspect CI and plan safe maintenance. |
+| [2027 public repository catalogue](docs/PUBLIC-REPOSITORIES-2027-01-01.md) | Dated projects and upstream attribution, with scope and maturity kept explicit. |
+
+The [2027 website source refresh](https://github.com/HenricHuntsman/repo-manager-ultimate/pull/23) updates the catalogue, loading screen and fallback behaviour. Its review and build are separate from live hosting; check the site date before relying on its status.
 
 ## 2027 engineering programme
 
