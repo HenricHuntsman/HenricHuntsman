@@ -14,7 +14,7 @@ I’m a developer in Australia building local AI tools and experimenting with Li
 | [RepoForge dashboard](https://repoforge-dashboard.vercel.app/) | Search and compare repositories, inspect CI and plan safe maintenance. |
 | [2027 public repository catalogue](docs/PUBLIC-REPOSITORIES-2027-01-01.md) | Dated projects and upstream attribution, with scope and maturity kept explicit. |
 
-The [2027 website source refresh](https://github.com/HenricHuntsman/repo-manager-ultimate/pull/23) updates the catalogue, loading screen and fallback behaviour. Its review and build are separate from live hosting; check the site date before relying on its status.
+The [2027 website source refresh](https://github.com/HenricHuntsman/repo-manager-ultimate/pull/23) updates the catalogue, loading screen, fallback behaviour and dependency lockfile. The candidate passed [full CI](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/53160819868), [public website validation](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/53160819847), [cloud continuity checks](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/53160819891) and [Linux package qualification](https://github.com/HenricHuntsman/repo-manager-ultimate/actions/runs/53160814704). The npm audit reported zero findings; 43 web, 17 Python and 3 cloud fixture tests passed. AppImage/Debian packages and the sandboxed offline Electron window passed hosted qualification. Native device acceptance and live hosting are separate; check the site date.
 
 ## 2027 engineering programme
 
