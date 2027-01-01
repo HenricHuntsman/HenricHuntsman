@@ -1,10 +1,24 @@
 ![Henric — Build, Test, Explore](assets/profile-banner.svg)
 
-# Henric Huntsman
+# Henric Huntsman · 2027
 
 I’m a developer in Australia building local AI tools and experimenting with Linux systems. I work on both ends of the stack, from the assembly instructions that run a language model to the terminal where you chat with it.
 
-**[Current public catalogue and 2027 readiness](docs/YEAR-END-ENGINEERING-2026-12-29.md)** · [Topic-based catalogue (20 December)](docs/PUBLIC-REPOSITORIES-2026-12-20.md) · **[Activity and changed files](docs/ACTIVITY-CHECK-2026-12-20.md)** · [GitHub repositories](https://github.com/HenricHuntsman?tab=repositories) · [DragonHub](https://repoforge-dashboard.vercel.app/dragonhub.html)
+**[2027 public project catalogue](docs/PUBLIC-REPOSITORIES-2027-01-01.md)** · [2026 year-end readiness](docs/YEAR-END-ENGINEERING-2026-12-29.md) · [Topic-based catalogue (20 December)](docs/PUBLIC-REPOSITORIES-2026-12-20.md) · **[Activity and changed files](docs/ACTIVITY-CHECK-2026-12-20.md)** · [GitHub repositories](https://github.com/HenricHuntsman?tab=repositories) · [DragonHub](https://repoforge-dashboard.vercel.app/dragonhub.html)
+
+## 2027 engineering programme
+
+**Local AI · Linux and virtualisation · Developer tools · Evidence-first delivery**
+
+The 2027 programme starts with test-gated development deployments, repeatable builds and explicit verification boundaries. The [public catalogue](docs/PUBLIC-REPOSITORIES-2027-01-01.md) records 57 public repositories with upstream attribution preserved.
+
+| Project | Verified development evidence | Next gate |
+| --- | --- | --- |
+| [Guardian](https://github.com/HenricHuntsman/DragonHub-Guardian) | [Hosted fixture tests and source deployment](https://github.com/HenricHuntsman/DragonHub-Guardian/actions/runs/53156937318); downloaded archive checksum passed on Fedora. [Dev history](https://github.com/HenricHuntsman/DragonHub-Guardian/deployments/dev). | Native hardware diagnosis and service behaviour remain open. |
+| [DragonForge OS](https://github.com/HenricHuntsman/DragonForge-OS) | [Hosted fixture tests and source deployment](https://github.com/HenricHuntsman/DragonForge-OS/actions/runs/53157587455); downloaded archive checksum passed on Fedora. [Dev history](https://github.com/HenricHuntsman/DragonForge-OS/deployments/dev). | Bootable image, native VM persistence and rollback evidence remain open. |
+| [DragonNova LLM](https://github.com/HenricHuntsman/DragonNova-LLM) | [Binary deployment candidate PR](https://github.com/HenricHuntsman/DragonNova-LLM/pull/5). | Review hosted CPU builds and first binary deployment; native GPU validation remains separate. |
+
+Guardian (89) and DragonForge (38) repeated 127 offline fixture tests on Fedora with zero failures. These are repeat test executions, not 127 newly created tests. Development deployments package source snapshots, not production installs or bootable images.
 
 ## Selected projects
 
@@ -16,8 +30,8 @@ I’m a developer in Australia building local AI tools and experimenting with Li
 | [Greenlight](https://github.com/HenricHuntsman/mini-AGI) | Investigates how a model resumes learning after a checkpoint in a fork of mini-AGI. | [Tests](https://github.com/HenricHuntsman/mini-AGI/tree/main/tests) |
 | [RepoForge](https://github.com/HenricHuntsman/repo-manager-ultimate) | Tracks repository health, build results and maintenance work. | [Dashboard guide](https://github.com/HenricHuntsman/repo-manager-ultimate#readme) |
 | [Nexus (VitruvianOS)](https://github.com/HenricHuntsman/Nexus) | Linux kernel modules bridging BeOS/Haiku userspace APIs. | [Upstream project](https://github.com/VitruvianOS/Vitruvian) |
-| [DragonHub Guardian](https://github.com/HenricHuntsman/DragonHub-Guardian) | Offline Linux crash-evidence research; deployment and hardware diagnosis unverified. | [Fixture verification](https://github.com/HenricHuntsman/DragonHub-Guardian/blob/bbc18c986eee36e46d6a12de5a484f14974ff80f/VERIFICATION-2026-12-29.md) |
-| [DragonForge OS](https://github.com/HenricHuntsman/DragonForge-OS) | Source-only VM persistence and signed metadata update research. | [Fixture verification](https://github.com/HenricHuntsman/DragonForge-OS/blob/dc42064c1e3e3b22af78efa48dfcbec3a182aab6/VERIFICATION-2026-12-29.md) |
+| [DragonHub Guardian](https://github.com/HenricHuntsman/DragonHub-Guardian) | Offline Linux crash-evidence research; source deployment verified, hardware diagnosis unverified. | [Fixture verification](https://github.com/HenricHuntsman/DragonHub-Guardian/blob/bbc18c986eee36e46d6a12de5a484f14974ff80f/VERIFICATION-2026-12-29.md) |
+| [DragonForge OS](https://github.com/HenricHuntsman/DragonForge-OS) | VM persistence and signed metadata update research; fixture-tested source deployment verified. | [Fixture verification](https://github.com/HenricHuntsman/DragonForge-OS/blob/dc42064c1e3e3b22af78efa48dfcbec3a182aab6/VERIFICATION-2026-12-29.md) |
 
 ## Project status
 
